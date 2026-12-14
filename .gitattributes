@@ -7,3 +7,4 @@
 *.[uU][rR][dD][fF] filter=lfs diff=lfs merge=lfs -text
 *.[pP][nN][gG] filter=lfs diff=lfs merge=lfs -text
 *.[gG][iI][fF] filter=lfs diff=lfs merge=lfs -text
+*.[gG][lL][bB] filter=lfs diff=lfs merge=lfs -text

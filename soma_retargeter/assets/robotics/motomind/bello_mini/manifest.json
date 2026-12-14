@@ -1,0 +1,9 @@
+{
+    "name": "bello_mini",
+    "desc": {
+        "urdf_path": "desc/urdf/bello_mini.urdf"
+    },
+    "retarget_configs": {
+        "soma": "configs/soma_to_bello_mini_retargeter_config.json"
+    }
+}
