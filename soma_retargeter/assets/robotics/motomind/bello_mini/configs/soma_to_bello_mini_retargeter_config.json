@@ -21,7 +21,7 @@
             "t_body": "torso_link",
             "r_body": "torso_link",
             "t_weight": 0.7,
-            "r_weight": 4.0
+            "r_weight": 8.0
         },
         "LeftArm": {
             "t_body": "left_upper_arm_link",
